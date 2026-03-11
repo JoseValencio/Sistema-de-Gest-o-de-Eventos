@@ -1,0 +1,6 @@
+@Sistema_de_Gestão_de_Eventos_HostAddress = http://localhost:5137
+
+GET {{Sistema_de_Gestão_de_Eventos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
